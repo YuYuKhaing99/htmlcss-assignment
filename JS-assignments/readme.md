@@ -41,6 +41,13 @@ Tehtävä 10: 2 p
 Tehdyt tehtävät:
 
 Tehtävä 2: 10p
+Mod5 was added last week on time but there is one change in app.py(./) and accidently updated today.
+### JS-moduulit 6
+
+Tehdyt tehtävät:
+
+Tehtävä 2: 3 p
+Tehtävä 3: 7 p
 
 
 
