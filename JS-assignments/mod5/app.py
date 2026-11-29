@@ -5,7 +5,7 @@ app = Flask(__name__)
 
 def load_dictionary():
     file_path = "JS-assignments/mod5/dictionary.json"
-    with open(file_path, "r", encoding="utf-8") as file:
+    with open("./dictionary.json", "r", encoding="utf-8") as file:
         return json.load(file)
 
 @app.route("/translate/<word>", methods=["GET"])
