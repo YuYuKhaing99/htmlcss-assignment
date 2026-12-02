@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>GO FISH GAME</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="icon" href="visuals/favicon.ico" type="image/ico">
+    <script src="paaohjelma.js" defer></script>
+  </head>
+
+  <body>
+    <header>
+      <div class="top">
+        <!-- Logo in the middle of the page -->
+        <div class="logo">
+          <img src="visuals/gofish-logo1.png" alt="My Logo" width="25%" />
+        </div>
+        <!-- Navigation Bar with functions -->
+        <nav>
+          <a>Start</a>
+          <a href="gofish_page3.html">Tools</a>
+          <a href="gofish_page4.html">Fish</a>
+          <a href="gofish_page5.html">About</a>
+        </nav>
+      </div>
+    </header>
+    <div id="gamearea">
+    <section>
+      <div id="pier">
+        <div class="midbox">
+        <button type="button" id="pause_button" onclick="pauseGame()">PAUSE</button>
+        <p class="mboxltext">TargetPoints: <strong id="target">0</strong></p>
+        <p class="mboxltext">Points: <strong id="score">0</strong></p>
+        </div>
+        <div id="hookcontainer">
+        <div id="hook" class="triangle-down"></div>
+        </div>
+        <div class="midbox">
+        <p class="mboxrtext">Level: <strong id="level">0</strong></p>        
+        <p class="mboxrtext">Timer: <strong id="timer">00:00</strong></p> 
+        <button id="start" onclick="gamestart()">Start game</button>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <!-- gamescreen with fish -->
+      <div id="lake">
+      </div>
+    </section>
+    </div>
+
+         <!-- Pause the game -->
+<div id="pause" class="pausebox" onclick="pauseoff()">
+<h2>Game paused</h2>
+<button id="resume_button">RESUME</button>
+<button id="restart_button">RESTART</button>
+<button id="save_button">SAVE</button>
+<button id="Exit">EXIT</button>
+</div>
+  </body>
+</html>

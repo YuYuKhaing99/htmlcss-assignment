@@ -1,0 +1,279 @@
+/*generic, shared css*/
+
+body {
+  margin: auto;
+  width: 60%;
+  height: 100%;
+  font-family:
+    Arial,
+    Trebuchet Ms,
+    sans-serif;
+  line-height: 1.5;
+  color: #e2ffff;
+  background-image: linear-gradient(to top, #debc5c, #628bdd);
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+html,
+body {
+  height: 100%; /*fixes issues with background color not stretching to end of page*/
+}
+
+h2 {
+  text-align: center;
+}
+
+/*index css*/
+
+#formbody {
+  background-image: linear-gradient(#1CB5E0 0%, #000851 100%);
+}
+
+.welcome {
+  /*yleinen flexbox, nätisti elementit pystyakseliin*/
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+
+/*nav css*/
+
+.top {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+
+.logo {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.1rem;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  margin-top: 0.1rem;
+  margin-bottom: 0.1rem;
+}
+
+nav a {
+  width: 10rem;
+  padding: 1rem;
+  border: 0.15rem solid black;
+  background-color: #d39a52;
+  text-align: center;
+  text-decoration: none;
+}
+
+
+/*page 2 css*/
+
+#gamearea {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+#pier {
+  width: 1000px;
+  height: 138.3px;
+  position: relative;
+  background-image: url("visuals/game-beach1.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow-block: visible;
+}
+
+.midbox {
+  display: flex;  
+  gap: 3rem;
+  align-items: flex-start;
+  justify-content: center;
+  width: 50%;
+  margin-bottom: 1rem;
+}
+
+/*fix for counters breaking alignment*/
+
+#hookcontainer {
+  width: 50px; /*fixed size for hook placement, top stays consistent*/
+}
+
+.midbox .mboxltext {
+  width: 10rem;
+  text-align: left;
+}
+
+.midbox .mboxrtext {
+  width: 10rem;
+  text-align: right;
+}
+
+.midbox button {
+  padding: 0.5rem;
+}
+
+.triangle-down {
+  width: 0;
+  height: 0;
+  border-left: 25px solid transparent;
+  border-right: 25px solid transparent;
+  border-top: 50px solid #3e3e3e;
+  transform: rotate(0deg);
+}
+
+.reel {
+position:absolute; 
+top: 50%;
+width: 4px;
+height: 4px;
+transform-origin: top center;
+border-radius: 4px;
+transform: rotate(0deg); 
+background-color: #3e3e3e;
+z-index: 2;
+}
+
+.net {
+position:absolute; 
+top: 50%;
+width: 50px;
+height: 4px;
+transform-origin: top center;
+border-radius: 4px;
+transform: rotate(0deg); 
+background-color: #3e3e3e;
+opacity: 50%;
+z-index: 2;
+}
+
+#lake {
+  width: 1000px;
+  height: 498px;
+  position: relative;
+  background-image: url("visuals/game-lake1.png");
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
+  z-index: 1;
+}
+
+#smallfish {
+  width: 113px;
+  height: 58px;
+  position: absolute;
+  background-image: url("visuals/smallfish1.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+
+#mediumfish {
+  width: 165px;
+  height: 85px;
+  position: absolute;
+  background-image: url("visuals/mediumfish1.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  top: 100px;
+}
+
+#bigfish {
+  width: 287px;
+  height: 92px;
+  position: absolute;
+  background-image: url("visuals/bigfish1.png");
+  background-position: center;
+  background-size: contain;
+  background-repeat: no-repeat;
+  top: 150px;
+}
+
+/*page 3 css*/
+
+.tools {
+  display: flex;
+}
+
+.item {
+  padding: 0.5rem;
+  border: 0.15rem solid rgb(1, 71, 83);
+  background-color: #7d898a;
+  text-align: center;
+  justify-content: center;
+}
+
+/*page 4 css*/
+
+.library {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.fishimg {
+  padding: 0.5rem;
+  border: 0.15rem solid rgb(1, 71, 83);
+  background-color: #7d898a;
+  text-align: center;
+  justify-content: center;
+  max-width: 90%;
+  display: flex;
+}
+
+.fishimg img {
+  max-width: 45%;
+  height: auto;
+}
+
+/*page 5 css*/
+
+.about {
+  display: flex;
+}
+
+.instructions {
+  padding: 0.5rem;
+  border: 0.15rem solid rgb(1, 71, 83);
+  background-color: #7d898a;
+  justify-content: center;
+}
+
+.instructions h3 {
+  text-align: center;
+}
+
+/*game page pause menu css*/
+
+#pause {
+  position: fixed; /* Sit on top of the page content */
+ /* Hidden by default */
+  display: none; /* changes to flex when pauseOn() activates */
+  width: 40%; /* Full width (cover the whole page) */
+  height: 30%; /* Full height (cover the whole page) */
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%,-50%);
+  background-color: rgba(78, 123, 173, 0.8); /* Black background with opacity */
+  z-index: 2; /* Specify a stack order in case you're using a different order for other elements */
+  cursor: pointer; /* Add a pointer on hover */
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+}
+
+#pause button {
+  background-color: rgba(96, 125, 161, 0.896);
+  color: gainsboro;
+  width: 19%;
+}
